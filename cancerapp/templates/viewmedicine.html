@@ -1,0 +1,17 @@
+<table border="=2">
+    <tr>
+        <th>MedicineName</th>
+        <th>Expiry</th>
+        <th>Count</th>
+    </tr>
+    {% for u in cr%}
+            <tr>
+                <td>{{u.medname}}</td>
+                <td>{{u.medexp}}</td>
+                <td>{{u.medcount}}</td>
+                <td><a href="/deletemedicine?id={{u.medid}}">Delete</a></td>
+            </tr>
+            {% endfor %}
+        </table>
+    </body>
+</html>

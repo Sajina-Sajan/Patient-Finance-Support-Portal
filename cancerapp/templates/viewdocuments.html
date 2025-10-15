@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="2">
+        <tr>
+            <th>Files</th>
+            <th>Type</th>
+        </tr>
+        {% for u in cr%}
+               <tr>
+                    <td>{{u.files}}</td>
+                    <td>{{u.type}}</td>
+                </tr>
+                {% endfor %}
+            </table>
+    
+</body>
+</html>
+
+    

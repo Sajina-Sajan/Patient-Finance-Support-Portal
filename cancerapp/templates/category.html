@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CATEGORY</title>
+</head>
+<body>
+    <form action="/cataction/">
+        <table>
+         <tr><td>Category</td>
+         <td><input type="text"name="category"></td></tr>
+         <td><input type="submit" value="submit"></td>
+        </table>  
+    </form>
+    <table border="2">
+        <tr>
+            <th>Category</th>
+        </tr>
+        {% for u in cr%}
+        <tr>
+            <td>{{u.category}}</td>
+            <td><a href="/deletecategory?cid={{u.cid}}">Delete</a></td>
+        </tr>
+        {% endfor %}
+    </table>
+    
+</body>
+</html>
